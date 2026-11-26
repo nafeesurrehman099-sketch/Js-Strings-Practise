@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg bg-primary navbar-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Navbar</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item ms-5">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item ms-5">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >Products</a>
+              </li>
+              <li class="nav-item ms-5">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >Services</a
+                >
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+   <div class="container-fluid">
+    <div class="row">
+        <div class="col text-center mt-2 mb-3">
+            <h3>Assignment No 4 Java Script</h3>
+        </div>
+        <hr>
+         <div class="col col-lg-6 col-md-6 col-sm-12 col-12">
+          <h4 class="text-center mt-4">Input</h4>
+          <div class=" d-flex justify-content-center border border-dark rounded py-4">
+            <input id="inputBox" type="text" placeholder="Type your text here" class=" py-2 w-75 fs-5 px-2 border rounded-start">
+            <input id="inputClear" class="px-2 btn btn-outline-dark" type="button" value="clear">
+          </div>
+        </div>
+        <div class="col col-lg-6 col-md-6 col-sm-12 col-12">
+          <h4 class="text-center mt-4">Original String</h4>
+          <div style="background-color: red;" class="text-white py-3 px-4 text-center rounded">
+            <p>I love my country <br> I am living in the pakistan <br>I am a patriot for my country.</p>
+          </div>
+        </div>
+      </div>
+      
+<div class="col-12">
+    <h4 class="text-center mt-4">Output / Result</h4>
+
+    <div id="outputBox"
+         class="border border-dark rounded p-3 text-center"
+         style="min-height: 150px;">
+
+        <span class="text-secondary">
+            Your output will appear here...
+        </span>
+
+    </div>
+
+    <div class="d-flex justify-content-center mt-4 mb-2">
+        <button id="outputClear" class="btn btn-outline-dark">
+            Clear Output
+        </button>
+    </div>
+</div>
+       <div class="row">
+        <div class="col col-lg-12 col-md-6 col-sm-12 col-12">
+          <h4 class="text-center mt-4">Buttons</h4>
+          <div class="border border-dark rounded py-3 px-5">
+
+            <div class="col col-lg-12 col-md-12 col-sm-12 d-flex ">
+              <button onclick="lowerCase()" class="w-100 btn btn-primary me-2">Convert to Lowercase</button>
+              <button onclick="upperCase()" class="w-100 btn btn-primary">Convert to Uppercase</button>
+            </div>
+            <div class="col col-lg-12 col-md-12 col-sm-12 d-flex my-1">
+              <button onclick="capitalize()" class="w-100 btn btn-primary me-2">Convert to Capitalize</button>
+              <button onclick="betterFormatting()" class="w-100 btn btn-primary">Better Formatting</button>
+            </div>
+            <div class="col col-lg-12 col-md-12 col-sm-12 d-flex my-1">
+              <button onclick="printCities()" class="w-100 btn btn-primary me-2">Print All Cities</button>
+              <button onclick="addCity()" class="w-100 btn btn-primary">Add Your City In List</button>
+            </div>
+            <div class="col col-lg-12 col-md-12 col-sm-12 d-flex my-1">
+              <button onclick="checkCity()" class="w-100 btn btn-primary me-2">Check Your City In List</button>
+              <button onclick="findWord()" class="w-100 btn btn-primary">Find This Word</button>
+            </div>
+            <div class="col col-lg-12 col-md-12 col-sm-12 d-flex justify-content-center my-1">
+              <button onclick="replaceWord()" class="w-50  btn btn-primary me-2">Replace This Word</button>
+            </div>
+          </div>
+        </div>
+         
+      </div>
+    </div>
+        
+    </div>
+   </div>
+    </main>
+    <script
+      src="script.js">
+    </script>
+  </body>
+</html>
